@@ -2,12 +2,14 @@
 layout: page
 permalink: /presentations/
 title: Presentations
-description: First-author talks and poster presentations.
+description: Talks, poster presentations, and science outreach.
 nav: true
 nav_order: 3
 ---
 
 ## 2026
+
+- **Distributing Stationary Qubit Entanglement through a Nonlocal Squeezed Reservoir** — Poster. SFB BeyondC Conference 2026, Vienna, Austria, September 20–25, 2026.
 
 - **Entangling remote qubits through a two-mode squeezed reservoir** — Poster. 6th quantA Workshop, Innsbruck, Austria, April 9, 2026.
 
@@ -36,3 +38,9 @@ nav_order: 3
 ## 2023
 
 - **Entanglement of two distant transmon qubits using Gaussian-correlated beams** — Poster. SFB BeyondC Autumn Workshop, Innsbruck, Austria, September 11–12, 2023.
+
+## Outreach
+
+- **Spooky action as a service: How quantum noise can bring distant qubits together** — Talk. Think and Drink, ISTA, Klosterneuburg, Austria, November 27, 2026.
+
+- **Quanta @ School** — School outreach event, October 6, 2025.

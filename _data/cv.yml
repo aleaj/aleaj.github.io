@@ -56,18 +56,6 @@ cv:
         date: "2026-02-24"
         url: https://arxiv.org/abs/2602.21364
         publisher: arXiv:2602.21364
-      - title: Towards distributing qubit entanglement in open waveguides using entangled microwave radiation
-        authors:
-          - Alejandro Andrés Juanes, Riya Sett, Joan Agustí Bruzón, Peter Rabl, Johannes M. Fink
-        journal: APS Global Physics Summit (conference abstract)
-        date: "2025-03-19"
-        url: https://summit.aps.org/events/MAR-M09/13
-      - title: Experimental progress towards a cryogenic phase-conjugate receiver for microwave quantum illumination
-        authors:
-          - Riya Sett, Alejandro A. Juanes, Joan Agusti, Shabir Barzanjeh, Peter Rabl, Johannes M. Fink
-        journal: APS March Meeting Abstracts, W52.009
-        date: "2024-03-07"
-        url: https://meetings-archive.aps.org/mar/2024/w52/9
       - title: High-impedance superconducting resonator for the dispersive readout of a nanomechanical qubit
         authors:
           - Alejandro Andrés Juanes
@@ -93,6 +81,7 @@ cv:
       - name: German
         summary: Intermediate
     Presentations:
+      - bullet: "Distributing Stationary Qubit Entanglement through a Nonlocal Squeezed Reservoir — Poster. SFB BeyondC Conference 2026, Vienna, Austria, September 20–25, 2026."
       - bullet: "Entangling remote qubits through a two-mode squeezed reservoir — Poster. 6th quantA Workshop, Innsbruck, Austria, April 9, 2026."
       - bullet: "Entangling remote qubits through a two-mode squeezed reservoir — Poster. Quantum Optics School, Obergurgl, Austria, February 22, 2026."
       - bullet: "Entangling remote qubits through a two-mode squeezed reservoir — Talk. SM2Q, University of Glasgow, Scotland, November 19, 2025."
@@ -104,6 +93,9 @@ cv:
       - bullet: "Entangling superconducting qubits with continuous-variable entangled light — Poster. SFB BeyondC Winter Workshop, ISTA, Klosterneuburg, Austria, February 25–26, 2025."
       - bullet: "Towards distributing qubit entanglement using two-mode squeezed radiation — Poster. 2nd quantA Workshop, ISTA, Klosterneuburg, Austria, June 13–14, 2024."
       - bullet: "Entanglement of two distant transmon qubits using Gaussian-correlated beams — Poster. SFB BeyondC Autumn Workshop, Innsbruck, Austria, September 11–12, 2023."
+    Outreach:
+      - bullet: "Spooky action as a service: How quantum noise can bring distant qubits together — Talk. Think and Drink, ISTA, Klosterneuburg, Austria, November 27, 2026."
+      - bullet: "Quanta @ School — School outreach event, October 6, 2025."
     Schools:
       - bullet: "Quantum Science: Implementations summer school, Benasque — June 2024."
       - bullet: VCQ Summer School — September 2023.
